@@ -1,0 +1,43 @@
+{
+ "source_file": "정산표.xlsx",
+ "meta": {
+  "entity": "주식회사 한빛코어",
+  "cur_end": "2026-06-30",
+  "pri_end": "2025-12-31",
+  "cur_period_label": "제21기 반기 2026.01.01 ~ 2026.06.30",
+  "pri_period_label": "제20기 2025.01.01 ~ 2025.12.31",
+  "gaap": "kifrs"
+ },
+ "wtb_bs": {
+  "sheet": "WBS",
+  "first_row": 3,
+  "last_row": 66,
+  "col_account": 1,
+  "col_cur": 3,
+  "col_pri": 2,
+  "cash_subtotal_row": 2,
+  "section_rows": {
+   "asset": 3,
+   "liability": 45,
+   "equity": 60
+  }
+ },
+ "wtb_pl": {
+  "sheet": "WPL",
+  "first_row": 2,
+  "last_row": 40,
+  "col_account": 1,
+  "col_cur": 2,
+  "net_income_account": "당기순이익"
+ },
+ "pl_tag_alias": {
+  "재고자산평가손실(환입)": "재고자산평가손실",
+  "대손상각비(환입)": "대손상각비",
+  "사용권자산상각비": "사용권자산감가상각비"
+ },
+ "journal": {
+  "file": "분개장.xlsx",
+  "schedule": "전기말명세서.xlsx",
+  "gate": "fail"
+ }
+}

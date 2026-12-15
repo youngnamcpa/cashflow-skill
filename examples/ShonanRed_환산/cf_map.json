@@ -1,0 +1,41 @@
+{
+ "source_file": "정산표.xlsx",
+ "meta": {
+  "entity": "Shonan Red Co., Ltd.",
+  "cur_end": "2026-06-30",
+  "pri_end": "2025-12-31",
+  "cur_period_label": "제20기 반기 2026.01.01 ~ 2026.06.30",
+  "pri_period_label": "제19기 2025.01.01 ~ 2025.12.31",
+  "gaap": "kifrs"
+ },
+ "wtb_bs": {
+  "sheet": "WBS",
+  "first_row": 3,
+  "last_row": 17,
+  "col_account": 1,
+  "col_cur": 3,
+  "col_pri": 2,
+  "cash_subtotal_row": 2,
+  "section_rows": {
+   "asset": 3,
+   "liability": 9,
+   "equity": 14
+  }
+ },
+ "wtb_pl": {
+  "sheet": "WPL",
+  "first_row": 2,
+  "last_row": 9,
+  "col_account": 1,
+  "col_cur": 2,
+  "net_income_account": "당기순이익"
+ },
+ "pl_tag_alias": {
+  "기타판매비와관리비": "기타판매비와관리비"
+ },
+ "journal": {
+  "file": "분개장.xlsx",
+  "rates": {"open": 9.92, "avg": 10, "close": 10},
+  "gate": "fail"
+ }
+}

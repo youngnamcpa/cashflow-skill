@@ -1,0 +1,6 @@
+{
+  "version": "1.7.0-reader",
+  "built": "2026-12-15T00:00:00",
+  "kit_hash": "1b5235d7eac24a56",
+  "_설명": "판 정보. kit_hash = skills/cashflow 아래 파일(경로+내용, 경로순)의 sha256 앞 16자리. 같으면 내용이 같다"
+}
